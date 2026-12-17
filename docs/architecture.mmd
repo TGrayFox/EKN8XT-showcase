@@ -1,0 +1,5 @@
+flowchart LR
+  UI["Browser / React"] --> API["Next.js routes"]
+  API --> CMS["Content and publishing services"]
+  CMS --> DATA["Draft and published content"]
+  OWNER["Authorized editor"] --> API

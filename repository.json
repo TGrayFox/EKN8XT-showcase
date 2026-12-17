@@ -1,0 +1,13 @@
+{
+  "name": "EKN8XT-showcase",
+  "description": "Engineering showcase of the EKN8XT portfolio: Next.js, React, TypeScript, content publishing and documented validation.",
+  "topics": [
+    "portfolio",
+    "nextjs",
+    "react",
+    "typescript",
+    "software-architecture",
+    "ai-assisted-development"
+  ],
+  "homepage": "https://ekn8xt.com"
+}
